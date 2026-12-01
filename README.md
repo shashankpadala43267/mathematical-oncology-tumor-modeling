@@ -1,5 +1,4 @@
 # Computational Modeling of Tumor Growth, Treatment Dynamics, and Drug Resistance
-# Computational Modeling of Tumor Growth, Treatment Dynamics, and Drug Resistance
 
 **Independent Computational Oncology Research Project | November 2026**
 
@@ -65,6 +64,28 @@ The simulations use hypothetical parameters and have
 not been experimentally or clinically validated.
 
 These mathematical findings illustrate how model assumptions and numerical methods influence computational predictions.
+## Selected Research Visualizations
+
+### 1. Treatment Scheduling
+
+![Treatment Scheduling](./treatment_scheduling.png)
+
+Comparison of continuous and intermittent treatment
+schedules and subsequent tumor regrowth.
+
+### 2. Treatment Parameter Sensitivity
+
+![Treatment Heatmap](./treatment_heatmap.png)
+
+Analysis of 900 combinations of treatment intensity
+and duration.
+
+### 3. Drug Resistance Dynamics
+
+![Drug Resistance](./drug_resistance.png)
+
+Simulation of drug-sensitive and drug-resistant
+tumor population dynamics.
 
 ## Treatment and Drug Resistance Analysis
 
