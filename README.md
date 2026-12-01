@@ -31,7 +31,7 @@ This independent computational research project explores mathematical oncology t
 
 ## Research Report
 
-[View the complete research report](research_report.pdf)
+[View the complete research report]research_report.pdf.
 
 ## Limitations
 
