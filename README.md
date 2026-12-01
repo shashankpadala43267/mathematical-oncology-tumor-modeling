@@ -23,12 +23,46 @@ How do mathematical growth assumptions, treatment intensity, treatment duration,
 - Evaluate 900 combinations of treatment intensity and duration.
 - Conduct parameter sensitivity analyses.
 - Model competition between drug-sensitive and drug-resistant tumor populations.
+- 
+- ## Key Findings
 
-## Key Findings
+- **Tumor Growth:** Increasing the exponential growth
+  rate from 0.2 to 0.4 per day reduced the modeled
+  doubling time from 3.47 to 1.73 days.
 
-- **Tumor Growth:** Exponential growth predicts unrestricted population growth, while logistic and Gompertz models incorporate growth limitations through a carrying capacity.
-- **Growth Rate Dynamics:** The logistic model predicts maximum absolute growth at 50% of carrying capacity, while the Gompertz model predicts maximum absolute growth at approximately 36.8% of carrying capacity.
-- **Numerical Accuracy:** The accuracy of Euler's method depends on the selected numerical time step.
+- **Growth Model Comparison:** Logistic and Gompertz
+  models reached maximum absolute growth rates at
+  population sizes of 500 and approximately 368 units,
+  respectively, with a carrying capacity of 1,000 units.
+
+- **Treatment Intensity:** Increasing the drug kill rate
+  from 0.1 to 0.5 per day reduced the day-40 modeled
+  tumor population from 473.92 to 0.71 units, a
+  difference of approximately 99.85%. However, the
+  population recovered to 991.5 units by day 100.
+
+- **Treatment Scheduling:** Continuous treatment
+  achieved a lower minimum population than intermittent
+  treatment (4.8 versus 36.8 units). However, neither
+  schedule maintained substantial suppression through
+  day 100.
+
+- **Parameter Sensitivity:** A parameter sweep evaluated
+  900 combinations of treatment intensity and duration
+  to investigate their effects on final tumor burden.
+
+- **Drug Resistance:** The proportion of pre-existing
+  resistant cells increased from 1% to 99.93% of the
+  modeled tumor population. The total population
+  recovered to 988.04 units by day 100.
+
+These results illustrate the distinction between
+short-term tumor reduction and long-term tumor control
+within simplified mathematical models.
+
+All populations are expressed in arbitrary units.
+The simulations use hypothetical parameters and have
+not been experimentally or clinically validated.
 
 These mathematical findings illustrate how model assumptions and numerical methods influence computational predictions.
 
