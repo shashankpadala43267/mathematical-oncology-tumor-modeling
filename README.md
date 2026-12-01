@@ -65,8 +65,8 @@ These mathematical findings illustrate how model assumptions and numerical metho
 | [Computational Notebook](./tumor_growth_models.ipynb) | Complete computational notebook containing models, simulations, and visualizations. |
 | [Python Source Code](./tumor_growth_models.py) | Python implementation of mathematical models and simulations. |
 | [Research Report](./research_report.pdf..docx) | Research methodology, results, figures, discussion, limitations, and references. |
+| [Project Dependencies](./requirements.txt) | Required Python libraries. |
 | [License](./LICENSE) | Project license. |
-
 ## Research Report
 
 The complete research report documents the mathematical foundations, computational methodology, simulation results, scientific interpretation, limitations, and future research directions.
@@ -87,7 +87,7 @@ The complete research report documents the mathematical foundations, computation
 Install the required Python libraries:
 
 ```bash
-pip install numpy scipy matplotlib
+pip install -r requirements.txt
 ```
 
 Run the Python source file:
